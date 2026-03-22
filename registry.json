@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "extensions": [
+    {
+      "name": "lyra-markdown-preview",
+      "displayName": "Markdown Preview",
+      "version": "1.0.0",
+      "description": "Live Markdown preview with Mermaid diagram support and PDF export",
+      "author": "Lyra",
+      "type": "plugin",
+      "url": "",
+      "repository": "https://github.com/anirbanbhat/lyra-markdown-preview.git"
+    },
+    {
+      "name": "lyra-vim-keys",
+      "displayName": "Vim Keybindings",
+      "version": "1.0.0",
+      "description": "Vim-style keyboard shortcuts for the editor",
+      "author": "Lyra Community",
+      "type": "plugin",
+      "url": "",
+      "repository": "https://github.com/anirbanbhat/lyra-vim-keys.git"
+    }
+  ]
+}
